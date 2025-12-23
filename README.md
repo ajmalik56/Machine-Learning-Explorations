@@ -14,7 +14,6 @@ Reviews can make or break a product; as a result, many companies take drastic me
 
 I clone a GitHub repository that contains the data set I use. This can be accomplished by simply downloading the repository using the link provided:
 
-`git clone https://github.com/ThaWeatherman/scrapers.git`
 
 ## 4. A Deep Reinforcement Algorithm in an OpenAI Gym Environment
 
@@ -26,7 +25,7 @@ The first step is to download and install all the dependencies. To install OpenA
 
 Using Git, download and install OpenAI easily using the following commands:
 
-`git clone https://github.com/openai/gym`
+
 `cd gym`
 `pip3 install -e . # minimal install`
 
@@ -73,9 +72,8 @@ Lastly, in the notebook `movie_review_classification`, I train and test the accu
 
 ## 7. Object Recognition
 
-In this project, I deploy a convolutional neural network (CNN) for object recognition. More specifically, I use the All-CNN network published in the 2015 ICLR paper, "Striving For Simplicity: The All Convolutional Net". This paper can be found at the following link:
+In this project, I deploy a convolutional neural network (CNN) for object recognition. More specifically, I use the All-CNN network published in the 2015 ICLR paper, "Striving For Simplicity: The All Convolutional Net". 
 
-https://arxiv.org/pdf/1412.6806.pdf
 
 This convolutional neural network obtained state-of-the-art performance at object recognition on the CIFAR-10 image dataset in 2015. I build this model using Keras, a high-level neural network application programming interface (API) that supports both Theano and Tensorflow backends. Either backend can be used; however, I will be using Theano.
 
